@@ -1,0 +1,88 @@
+{
+  "C001": {
+    "runs": [
+      {
+        "run_id": "37daa57fbb29",
+        "time": "2026-12-31T15:19:37+00:00",
+        "net_worth": 482000.0,
+        "findings": [
+          "unusual_amount:C001-T049",
+          "concentration:NOVA",
+          "possible_duplicate:C001-T050+C001-T051",
+          "allocation_drift:equity"
+        ],
+        "dismissed": [],
+        "review": "pending_review"
+      }
+    ],
+    "profile": {
+      "cached_on": "2026-12-31",
+      "risk_profile": "moderate",
+      "goals": [
+        "Retire at 60",
+        "Fund college costs"
+      ],
+      "last_contact": "2026-10-20"
+    }
+  },
+  "C002": {
+    "runs": [
+      {
+        "run_id": "ac889536461a",
+        "time": "2026-12-31T15:19:37+00:00",
+        "net_worth": 335000.0,
+        "findings": [],
+        "dismissed": [],
+        "review": "not_required"
+      }
+    ],
+    "profile": {
+      "cached_on": "2026-12-31",
+      "risk_profile": "moderate",
+      "goals": [
+        "Buy a second home"
+      ],
+      "last_contact": "2026-11-12"
+    }
+  },
+  "C003": {
+    "runs": [
+      {
+        "run_id": "c0a1a31c87d4",
+        "time": "2026-12-31T15:19:37+00:00",
+        "net_worth": 36100.0,
+        "findings": [
+          "cash_structuring:C003-T049",
+          "low_liquidity:cash",
+          "spending_increase:2026-12",
+          "high_debt:liabilities",
+          "allocation_drift:equity",
+          "contact_gap:last_contact"
+        ],
+        "dismissed": [],
+        "review": "pending_review"
+      }
+    ],
+    "profile": {
+      "cached_on": "2026-12-31",
+      "risk_profile": "conservative",
+      "goals": [
+        "Pay down debt"
+      ],
+      "last_contact": "2026-04-02"
+    }
+  },
+  "C004": {
+    "runs": [
+      {
+        "run_id": "7626c33ead97",
+        "time": "2026-12-31T15:19:37+00:00",
+        "net_worth": 28000.0,
+        "findings": [],
+        "dismissed": [],
+        "review": "pending_review"
+      }
+    ],
+    "profile": null
+  }
+}

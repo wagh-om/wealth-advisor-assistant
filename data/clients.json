@@ -1,0 +1,1204 @@
+[
+  {
+    "client_id": "C001",
+    "name": "Morgan Ellis",
+    "as_of": "2026-12-31",
+    "cash": 62000,
+    "liabilities": 310000,
+    "monthly_income": 14000,
+    "holdings": [
+      {
+        "symbol": "NOVA",
+        "asset_class": "equity",
+        "value": 410000,
+        "diversified": false
+      },
+      {
+        "symbol": "TOTALMKT",
+        "asset_class": "equity",
+        "value": 180000,
+        "diversified": true
+      },
+      {
+        "symbol": "AGGBOND",
+        "asset_class": "fixed_income",
+        "value": 140000,
+        "diversified": true
+      }
+    ],
+    "transactions": [
+      {
+        "id": "C001-T001",
+        "date": "2026-07-01",
+        "amount": 14000,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C001-T002",
+        "date": "2026-07-02",
+        "amount": -3200,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C001-T003",
+        "date": "2026-07-06",
+        "amount": -187.82,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T004",
+        "date": "2026-07-13",
+        "amount": -250.57,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T005",
+        "date": "2026-07-20",
+        "amount": -243.21,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T006",
+        "date": "2026-07-27",
+        "amount": -198.45,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T007",
+        "date": "2026-07-10",
+        "amount": -179.51,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C001-T008",
+        "date": "2026-07-24",
+        "amount": -174.55,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C001-T009",
+        "date": "2026-08-01",
+        "amount": 14000,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C001-T010",
+        "date": "2026-08-02",
+        "amount": -3200,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C001-T011",
+        "date": "2026-08-06",
+        "amount": -233.34,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T012",
+        "date": "2026-08-13",
+        "amount": -245.41,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T013",
+        "date": "2026-08-20",
+        "amount": -184.26,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T014",
+        "date": "2026-08-27",
+        "amount": -178.49,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T015",
+        "date": "2026-08-10",
+        "amount": -216.26,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C001-T016",
+        "date": "2026-08-24",
+        "amount": -172.74,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C001-T017",
+        "date": "2026-09-01",
+        "amount": 14000,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C001-T018",
+        "date": "2026-09-02",
+        "amount": -3200,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C001-T019",
+        "date": "2026-09-06",
+        "amount": -243.08,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T020",
+        "date": "2026-09-13",
+        "amount": -176.19,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T021",
+        "date": "2026-09-20",
+        "amount": -215.19,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T022",
+        "date": "2026-09-27",
+        "amount": -239.5,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T023",
+        "date": "2026-09-10",
+        "amount": -150.71,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C001-T024",
+        "date": "2026-09-24",
+        "amount": -228.09,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C001-T025",
+        "date": "2026-10-01",
+        "amount": 14000,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C001-T026",
+        "date": "2026-10-02",
+        "amount": -3200,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C001-T027",
+        "date": "2026-10-06",
+        "amount": -255.33,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T028",
+        "date": "2026-10-13",
+        "amount": -178.69,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T029",
+        "date": "2026-10-20",
+        "amount": -178.24,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T030",
+        "date": "2026-10-27",
+        "amount": -223.64,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T031",
+        "date": "2026-10-10",
+        "amount": -227.43,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C001-T032",
+        "date": "2026-10-24",
+        "amount": -167.17,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C001-T033",
+        "date": "2026-11-01",
+        "amount": 14000,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C001-T034",
+        "date": "2026-11-02",
+        "amount": -3200,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C001-T035",
+        "date": "2026-11-06",
+        "amount": -195.06,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T036",
+        "date": "2026-11-13",
+        "amount": -213.15,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T037",
+        "date": "2026-11-20",
+        "amount": -178.56,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T038",
+        "date": "2026-11-27",
+        "amount": -195.51,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T039",
+        "date": "2026-11-10",
+        "amount": -173.29,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C001-T040",
+        "date": "2026-11-24",
+        "amount": -179.55,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C001-T041",
+        "date": "2026-12-01",
+        "amount": 14000,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C001-T042",
+        "date": "2026-12-02",
+        "amount": -3200,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C001-T043",
+        "date": "2026-12-06",
+        "amount": -196.51,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T044",
+        "date": "2026-12-13",
+        "amount": -196.32,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T045",
+        "date": "2026-12-20",
+        "amount": -195.25,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T046",
+        "date": "2026-12-27",
+        "amount": -216.45,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C001-T047",
+        "date": "2026-12-10",
+        "amount": -157.3,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C001-T048",
+        "date": "2026-12-24",
+        "amount": -128.32,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C001-T049",
+        "date": "2026-11-18",
+        "amount": -48000,
+        "category": "wire",
+        "counterparty": "Harbor Point Holdings"
+      },
+      {
+        "id": "C001-T050",
+        "date": "2026-12-09",
+        "amount": -1850,
+        "category": "home_repair",
+        "counterparty": "Northside Roofing"
+      },
+      {
+        "id": "C001-T051",
+        "date": "2026-12-10",
+        "amount": -1850,
+        "category": "home_repair",
+        "counterparty": "Northside Roofing"
+      }
+    ]
+  },
+  {
+    "client_id": "C002",
+    "name": "Priya Raman",
+    "as_of": "2026-12-31",
+    "cash": 45000,
+    "liabilities": 95000,
+    "monthly_income": 9500,
+    "holdings": [
+      {
+        "symbol": "TOTALMKT",
+        "asset_class": "equity",
+        "value": 235000,
+        "diversified": true
+      },
+      {
+        "symbol": "AGGBOND",
+        "asset_class": "fixed_income",
+        "value": 150000,
+        "diversified": true
+      }
+    ],
+    "transactions": [
+      {
+        "id": "C002-T001",
+        "date": "2026-07-01",
+        "amount": 9500,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C002-T002",
+        "date": "2026-07-02",
+        "amount": -2100,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C002-T003",
+        "date": "2026-07-06",
+        "amount": -189.19,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T004",
+        "date": "2026-07-13",
+        "amount": -188.66,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T005",
+        "date": "2026-07-20",
+        "amount": -131.62,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T006",
+        "date": "2026-07-27",
+        "amount": -133.43,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T007",
+        "date": "2026-07-10",
+        "amount": -144.16,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C002-T008",
+        "date": "2026-07-24",
+        "amount": -136.99,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C002-T009",
+        "date": "2026-08-01",
+        "amount": 9500,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C002-T010",
+        "date": "2026-08-02",
+        "amount": -2100,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C002-T011",
+        "date": "2026-08-06",
+        "amount": -170.86,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T012",
+        "date": "2026-08-13",
+        "amount": -147.72,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T013",
+        "date": "2026-08-20",
+        "amount": -166.78,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T014",
+        "date": "2026-08-27",
+        "amount": -166.84,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T015",
+        "date": "2026-08-10",
+        "amount": -125.85,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C002-T016",
+        "date": "2026-08-24",
+        "amount": -95.4,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C002-T017",
+        "date": "2026-09-01",
+        "amount": 9500,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C002-T018",
+        "date": "2026-09-02",
+        "amount": -2100,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C002-T019",
+        "date": "2026-09-06",
+        "amount": -155.56,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T020",
+        "date": "2026-09-13",
+        "amount": -153.19,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T021",
+        "date": "2026-09-20",
+        "amount": -174.27,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T022",
+        "date": "2026-09-27",
+        "amount": -191.67,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T023",
+        "date": "2026-09-10",
+        "amount": -152.36,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C002-T024",
+        "date": "2026-09-24",
+        "amount": -123.18,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C002-T025",
+        "date": "2026-10-01",
+        "amount": 9500,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C002-T026",
+        "date": "2026-10-02",
+        "amount": -2100,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C002-T027",
+        "date": "2026-10-06",
+        "amount": -156.47,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T028",
+        "date": "2026-10-13",
+        "amount": -145.17,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T029",
+        "date": "2026-10-20",
+        "amount": -130.3,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T030",
+        "date": "2026-10-27",
+        "amount": -129.76,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T031",
+        "date": "2026-10-10",
+        "amount": -117.47,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C002-T032",
+        "date": "2026-10-24",
+        "amount": -106.93,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C002-T033",
+        "date": "2026-11-01",
+        "amount": 9500,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C002-T034",
+        "date": "2026-11-02",
+        "amount": -2100,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C002-T035",
+        "date": "2026-11-06",
+        "amount": -152.32,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T036",
+        "date": "2026-11-13",
+        "amount": -185.07,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T037",
+        "date": "2026-11-20",
+        "amount": -161.65,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T038",
+        "date": "2026-11-27",
+        "amount": -163.87,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T039",
+        "date": "2026-11-10",
+        "amount": -101.0,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C002-T040",
+        "date": "2026-11-24",
+        "amount": -85.72,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C002-T041",
+        "date": "2026-12-01",
+        "amount": 9500,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C002-T042",
+        "date": "2026-12-02",
+        "amount": -2100,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C002-T043",
+        "date": "2026-12-06",
+        "amount": -148.81,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T044",
+        "date": "2026-12-13",
+        "amount": -136.75,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T045",
+        "date": "2026-12-20",
+        "amount": -160.65,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T046",
+        "date": "2026-12-27",
+        "amount": -191.92,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C002-T047",
+        "date": "2026-12-10",
+        "amount": -132.56,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C002-T048",
+        "date": "2026-12-24",
+        "amount": -97.09,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      }
+    ]
+  },
+  {
+    "client_id": "C003",
+    "name": "Daniel Osei",
+    "as_of": "2026-12-31",
+    "cash": 3100,
+    "liabilities": 60000,
+    "monthly_income": 7000,
+    "holdings": [
+      {
+        "symbol": "TOTALMKT",
+        "asset_class": "equity",
+        "value": 52000,
+        "diversified": true
+      },
+      {
+        "symbol": "AGGBOND",
+        "asset_class": "fixed_income",
+        "value": 41000,
+        "diversified": true
+      }
+    ],
+    "transactions": [
+      {
+        "id": "C003-T001",
+        "date": "2026-07-01",
+        "amount": 7000,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C003-T002",
+        "date": "2026-07-02",
+        "amount": -2400,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C003-T003",
+        "date": "2026-07-06",
+        "amount": -170.09,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T004",
+        "date": "2026-07-13",
+        "amount": -193.36,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T005",
+        "date": "2026-07-20",
+        "amount": -180.12,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T006",
+        "date": "2026-07-27",
+        "amount": -197.9,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T007",
+        "date": "2026-07-10",
+        "amount": -161.31,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C003-T008",
+        "date": "2026-07-24",
+        "amount": -110.9,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C003-T009",
+        "date": "2026-08-01",
+        "amount": 7000,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C003-T010",
+        "date": "2026-08-02",
+        "amount": -2400,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C003-T011",
+        "date": "2026-08-06",
+        "amount": -153.0,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T012",
+        "date": "2026-08-13",
+        "amount": -215.65,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T013",
+        "date": "2026-08-20",
+        "amount": -171.71,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T014",
+        "date": "2026-08-27",
+        "amount": -169.81,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T015",
+        "date": "2026-08-10",
+        "amount": -194.61,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C003-T016",
+        "date": "2026-08-24",
+        "amount": -147.32,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C003-T017",
+        "date": "2026-09-01",
+        "amount": 7000,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C003-T018",
+        "date": "2026-09-02",
+        "amount": -2400,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C003-T019",
+        "date": "2026-09-06",
+        "amount": -215.57,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T020",
+        "date": "2026-09-13",
+        "amount": -188.2,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T021",
+        "date": "2026-09-20",
+        "amount": -200.57,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T022",
+        "date": "2026-09-27",
+        "amount": -163.45,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T023",
+        "date": "2026-09-10",
+        "amount": -162.14,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C003-T024",
+        "date": "2026-09-24",
+        "amount": -183.12,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C003-T025",
+        "date": "2026-10-01",
+        "amount": 7000,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C003-T026",
+        "date": "2026-10-02",
+        "amount": -2400,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C003-T027",
+        "date": "2026-10-06",
+        "amount": -191.76,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T028",
+        "date": "2026-10-13",
+        "amount": -208.34,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T029",
+        "date": "2026-10-20",
+        "amount": -203.03,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T030",
+        "date": "2026-10-27",
+        "amount": -156.87,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T031",
+        "date": "2026-10-10",
+        "amount": -173.24,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C003-T032",
+        "date": "2026-10-24",
+        "amount": -158.2,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C003-T033",
+        "date": "2026-11-01",
+        "amount": 7000,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C003-T034",
+        "date": "2026-11-02",
+        "amount": -2400,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C003-T035",
+        "date": "2026-11-06",
+        "amount": -174.9,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T036",
+        "date": "2026-11-13",
+        "amount": -154.36,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T037",
+        "date": "2026-11-20",
+        "amount": -217.78,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T038",
+        "date": "2026-11-27",
+        "amount": -187.93,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T039",
+        "date": "2026-11-10",
+        "amount": -169.69,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C003-T040",
+        "date": "2026-11-24",
+        "amount": -184.09,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C003-T041",
+        "date": "2026-12-01",
+        "amount": 7000,
+        "category": "salary",
+        "counterparty": "Employer payroll"
+      },
+      {
+        "id": "C003-T042",
+        "date": "2026-12-02",
+        "amount": -2400,
+        "category": "housing",
+        "counterparty": "Mortgage payment"
+      },
+      {
+        "id": "C003-T043",
+        "date": "2026-12-06",
+        "amount": -206.27,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T044",
+        "date": "2026-12-13",
+        "amount": -222.0,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T045",
+        "date": "2026-12-20",
+        "amount": -182.02,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T046",
+        "date": "2026-12-27",
+        "amount": -212.87,
+        "category": "groceries",
+        "counterparty": "Supermarket"
+      },
+      {
+        "id": "C003-T047",
+        "date": "2026-12-10",
+        "amount": -145.02,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C003-T048",
+        "date": "2026-12-24",
+        "amount": -189.2,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C003-T049",
+        "date": "2026-10-05",
+        "amount": 9200,
+        "category": "cash_deposit",
+        "counterparty": "Branch deposit"
+      },
+      {
+        "id": "C003-T050",
+        "date": "2026-10-08",
+        "amount": 9500,
+        "category": "cash_deposit",
+        "counterparty": "Branch deposit"
+      },
+      {
+        "id": "C003-T051",
+        "date": "2026-10-14",
+        "amount": 8900,
+        "category": "cash_deposit",
+        "counterparty": "Branch deposit"
+      },
+      {
+        "id": "C003-T052",
+        "date": "2026-12-12",
+        "amount": -1400,
+        "category": "travel",
+        "counterparty": "Skyline Airways"
+      },
+      {
+        "id": "C003-T053",
+        "date": "2026-12-19",
+        "amount": -1100,
+        "category": "travel",
+        "counterparty": "Coastal Hotels"
+      }
+    ]
+  },
+  {
+    "client_id": "C004",
+    "name": "Alex Chen",
+    "as_of": "2026-12-31",
+    "cash": 8000,
+    "liabilities": 0,
+    "monthly_income": null,
+    "holdings": [
+      {
+        "symbol": "TOTALMKT",
+        "asset_class": "equity",
+        "value": 20000,
+        "diversified": true
+      }
+    ],
+    "transactions": [
+      {
+        "id": "C004-T001",
+        "date": "2026-10-03",
+        "amount": -900,
+        "category": "housing",
+        "counterparty": "Rent"
+      },
+      {
+        "id": "C004-T002",
+        "date": "2026-11-03",
+        "amount": -900,
+        "category": "housing",
+        "counterparty": "Rent"
+      },
+      {
+        "id": "C004-T003",
+        "date": "2026-12-03",
+        "amount": -900,
+        "category": "housing",
+        "counterparty": "Rent"
+      },
+      {
+        "id": "C004-T004",
+        "date": "2026-13-45",
+        "amount": -50,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C004-T005",
+        "date": "2026-12-05",
+        "amount": "fifty",
+        "category": "dining",
+        "counterparty": "Restaurants"
+      },
+      {
+        "id": "C004-T001",
+        "date": "2026-12-06",
+        "amount": -40,
+        "category": "dining",
+        "counterparty": "Restaurants"
+      }
+    ]
+  }
+]

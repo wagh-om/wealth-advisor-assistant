@@ -1,0 +1,73 @@
+{"time": "2026-12-31T15:19:37.595436+00:00", "level": "INFO", "run_id": "37daa57fbb29", "source": "advisor.orchestrator", "event": "run_started", "client_id": "C001"}
+{"time": "2026-12-31T15:19:37.595862+00:00", "level": "INFO", "run_id": "37daa57fbb29", "source": "advisor.orchestrator", "event": "step_selected", "step": "fetch"}
+{"time": "2026-12-31T15:19:37.598958+00:00", "level": "DEBUG", "run_id": "37daa57fbb29", "source": "advisor.tools", "event": "tool_ok", "tool": "load_client_financials", "attempt": 1, "ms": 2.6}
+{"time": "2026-12-31T15:19:37.600077+00:00", "level": "DEBUG", "run_id": "37daa57fbb29", "source": "advisor.tools", "event": "tool_ok", "tool": "get_crm_profile", "attempt": 1, "ms": 0.7}
+{"time": "2026-12-31T15:19:37.641068+00:00", "level": "INFO", "run_id": "37daa57fbb29", "source": "live", "event": "crm_profile_resolved"}
+{"time": "2026-12-31T15:19:37.641648+00:00", "level": "INFO", "run_id": "37daa57fbb29", "source": "advisor.orchestrator", "event": "step_selected", "step": "analyze"}
+{"time": "2026-12-31T15:19:37.643076+00:00", "level": "DEBUG", "run_id": "37daa57fbb29", "source": "advisor.tools", "event": "tool_ok", "tool": "compute_metrics", "attempt": 1, "ms": 1.1}
+{"time": "2026-12-31T15:19:37.643680+00:00", "level": "DEBUG", "run_id": "37daa57fbb29", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_unusual_amounts", "attempt": 1, "ms": 0.3}
+{"time": "2026-12-31T15:19:37.644103+00:00", "level": "DEBUG", "run_id": "37daa57fbb29", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_duplicate_payments", "attempt": 1, "ms": 0.2}
+{"time": "2026-12-31T15:19:37.644368+00:00", "level": "DEBUG", "run_id": "37daa57fbb29", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_cash_structuring", "attempt": 1, "ms": 0.0}
+{"time": "2026-12-31T15:19:37.645523+00:00", "level": "DEBUG", "run_id": "37daa57fbb29", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_spending_trend", "attempt": 1, "ms": 0.9}
+{"time": "2026-12-31T15:19:37.645815+00:00", "level": "DEBUG", "run_id": "37daa57fbb29", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_portfolio_risks", "attempt": 1, "ms": 0.0}
+{"time": "2026-12-31T15:19:37.645963+00:00", "level": "DEBUG", "run_id": "37daa57fbb29", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_profile_risks", "attempt": 1, "ms": 0.1}
+{"time": "2026-12-31T15:19:37.646045+00:00", "level": "INFO", "run_id": "37daa57fbb29", "source": "advisor.analyzer", "event": "analysis_done", "findings": 4, "codes": ["allocation_drift", "concentration", "possible_duplicate", "unusual_amount"]}
+{"time": "2026-12-31T15:19:37.646105+00:00", "level": "INFO", "run_id": "37daa57fbb29", "source": "advisor.orchestrator", "event": "step_selected", "step": "recommend"}
+{"time": "2026-12-31T15:19:37.646173+00:00", "level": "INFO", "run_id": "37daa57fbb29", "source": "advisor.recommender", "event": "recommendations_ready", "count": 4}
+{"time": "2026-12-31T15:19:37.646235+00:00", "level": "INFO", "run_id": "37daa57fbb29", "source": "advisor.orchestrator", "event": "step_selected", "step": "review"}
+{"time": "2026-12-31T15:19:37.646293+00:00", "level": "INFO", "run_id": "37daa57fbb29", "source": "advisor.orchestrator", "event": "review_decision", "decision": "pending_review", "dismissed": 0}
+{"time": "2026-12-31T15:19:37.649406+00:00", "level": "INFO", "run_id": "37daa57fbb29", "source": "advisor.orchestrator", "event": "run_finished", "status": "pending_review"}
+{"time": "2026-12-31T15:19:37.649878+00:00", "level": "INFO", "run_id": "ac889536461a", "source": "advisor.orchestrator", "event": "run_started", "client_id": "C002"}
+{"time": "2026-12-31T15:19:37.650115+00:00", "level": "INFO", "run_id": "ac889536461a", "source": "advisor.orchestrator", "event": "step_selected", "step": "fetch"}
+{"time": "2026-12-31T15:19:37.652743+00:00", "level": "DEBUG", "run_id": "ac889536461a", "source": "advisor.tools", "event": "tool_ok", "tool": "load_client_financials", "attempt": 1, "ms": 2.4}
+{"time": "2026-12-31T15:19:37.653528+00:00", "level": "DEBUG", "run_id": "ac889536461a", "source": "advisor.tools", "event": "tool_ok", "tool": "get_crm_profile", "attempt": 1, "ms": 0.5}
+{"time": "2026-12-31T15:19:37.655836+00:00", "level": "INFO", "run_id": "ac889536461a", "source": "live", "event": "crm_profile_resolved"}
+{"time": "2026-12-31T15:19:37.656161+00:00", "level": "INFO", "run_id": "ac889536461a", "source": "advisor.orchestrator", "event": "step_selected", "step": "analyze"}
+{"time": "2026-12-31T15:19:37.657526+00:00", "level": "DEBUG", "run_id": "ac889536461a", "source": "advisor.tools", "event": "tool_ok", "tool": "compute_metrics", "attempt": 1, "ms": 1.1}
+{"time": "2026-12-31T15:19:37.658044+00:00", "level": "DEBUG", "run_id": "ac889536461a", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_unusual_amounts", "attempt": 1, "ms": 0.2}
+{"time": "2026-12-31T15:19:37.658378+00:00", "level": "DEBUG", "run_id": "ac889536461a", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_duplicate_payments", "attempt": 1, "ms": 0.1}
+{"time": "2026-12-31T15:19:37.658597+00:00", "level": "DEBUG", "run_id": "ac889536461a", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_cash_structuring", "attempt": 1, "ms": 0.0}
+{"time": "2026-12-31T15:19:37.659693+00:00", "level": "DEBUG", "run_id": "ac889536461a", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_spending_trend", "attempt": 1, "ms": 0.9}
+{"time": "2026-12-31T15:19:37.659933+00:00", "level": "DEBUG", "run_id": "ac889536461a", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_portfolio_risks", "attempt": 1, "ms": 0.0}
+{"time": "2026-12-31T15:19:37.660150+00:00", "level": "DEBUG", "run_id": "ac889536461a", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_profile_risks", "attempt": 1, "ms": 0.0}
+{"time": "2026-12-31T15:19:37.660328+00:00", "level": "INFO", "run_id": "ac889536461a", "source": "advisor.analyzer", "event": "analysis_done", "findings": 0, "codes": []}
+{"time": "2026-12-31T15:19:37.660483+00:00", "level": "INFO", "run_id": "ac889536461a", "source": "advisor.orchestrator", "event": "step_selected", "step": "recommend"}
+{"time": "2026-12-31T15:19:37.660623+00:00", "level": "INFO", "run_id": "ac889536461a", "source": "advisor.recommender", "event": "recommendations_ready", "count": 0}
+{"time": "2026-12-31T15:19:37.663387+00:00", "level": "INFO", "run_id": "ac889536461a", "source": "advisor.orchestrator", "event": "run_finished", "status": "no_review_required"}
+{"time": "2026-12-31T15:19:37.663813+00:00", "level": "INFO", "run_id": "c0a1a31c87d4", "source": "advisor.orchestrator", "event": "run_started", "client_id": "C003"}
+{"time": "2026-12-31T15:19:37.664020+00:00", "level": "INFO", "run_id": "c0a1a31c87d4", "source": "advisor.orchestrator", "event": "step_selected", "step": "fetch"}
+{"time": "2026-12-31T15:19:37.666390+00:00", "level": "DEBUG", "run_id": "c0a1a31c87d4", "source": "advisor.tools", "event": "tool_ok", "tool": "load_client_financials", "attempt": 1, "ms": 2.2}
+{"time": "2026-12-31T15:19:37.667354+00:00", "level": "DEBUG", "run_id": "c0a1a31c87d4", "source": "advisor.tools", "event": "tool_ok", "tool": "get_crm_profile", "attempt": 1, "ms": 0.6}
+{"time": "2026-12-31T15:19:37.670142+00:00", "level": "INFO", "run_id": "c0a1a31c87d4", "source": "live", "event": "crm_profile_resolved"}
+{"time": "2026-12-31T15:19:37.670493+00:00", "level": "INFO", "run_id": "c0a1a31c87d4", "source": "advisor.orchestrator", "event": "step_selected", "step": "analyze"}
+{"time": "2026-12-31T15:19:37.671803+00:00", "level": "DEBUG", "run_id": "c0a1a31c87d4", "source": "advisor.tools", "event": "tool_ok", "tool": "compute_metrics", "attempt": 1, "ms": 1.1}
+{"time": "2026-12-31T15:19:37.672327+00:00", "level": "DEBUG", "run_id": "c0a1a31c87d4", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_unusual_amounts", "attempt": 1, "ms": 0.2}
+{"time": "2026-12-31T15:19:37.672708+00:00", "level": "DEBUG", "run_id": "c0a1a31c87d4", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_duplicate_payments", "attempt": 1, "ms": 0.1}
+{"time": "2026-12-31T15:19:37.673168+00:00", "level": "DEBUG", "run_id": "c0a1a31c87d4", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_cash_structuring", "attempt": 1, "ms": 0.1}
+{"time": "2026-12-31T15:19:37.674378+00:00", "level": "DEBUG", "run_id": "c0a1a31c87d4", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_spending_trend", "attempt": 1, "ms": 0.9}
+{"time": "2026-12-31T15:19:37.674633+00:00", "level": "DEBUG", "run_id": "c0a1a31c87d4", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_portfolio_risks", "attempt": 1, "ms": 0.0}
+{"time": "2026-12-31T15:19:37.674783+00:00", "level": "DEBUG", "run_id": "c0a1a31c87d4", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_profile_risks", "attempt": 1, "ms": 0.0}
+{"time": "2026-12-31T15:19:37.674939+00:00", "level": "INFO", "run_id": "c0a1a31c87d4", "source": "advisor.analyzer", "event": "analysis_done", "findings": 6, "codes": ["allocation_drift", "cash_structuring", "contact_gap", "high_debt", "low_liquidity", "spending_increase"]}
+{"time": "2026-12-31T15:19:37.675238+00:00", "level": "INFO", "run_id": "c0a1a31c87d4", "source": "advisor.orchestrator", "event": "step_selected", "step": "recommend"}
+{"time": "2026-12-31T15:19:37.675568+00:00", "level": "INFO", "run_id": "c0a1a31c87d4", "source": "advisor.recommender", "event": "recommendations_ready", "count": 6}
+{"time": "2026-12-31T15:19:37.675767+00:00", "level": "INFO", "run_id": "c0a1a31c87d4", "source": "advisor.orchestrator", "event": "step_selected", "step": "review"}
+{"time": "2026-12-31T15:19:37.675850+00:00", "level": "INFO", "run_id": "c0a1a31c87d4", "source": "advisor.orchestrator", "event": "review_decision", "decision": "pending_review", "dismissed": 0}
+{"time": "2026-12-31T15:19:37.678862+00:00", "level": "INFO", "run_id": "c0a1a31c87d4", "source": "advisor.orchestrator", "event": "run_finished", "status": "pending_review"}
+{"time": "2026-12-31T15:19:37.679304+00:00", "level": "INFO", "run_id": "7626c33ead97", "source": "advisor.orchestrator", "event": "run_started", "client_id": "C004"}
+{"time": "2026-12-31T15:19:37.679490+00:00", "level": "INFO", "run_id": "7626c33ead97", "source": "advisor.orchestrator", "event": "step_selected", "step": "fetch"}
+{"time": "2026-12-31T15:19:37.681292+00:00", "level": "DEBUG", "run_id": "7626c33ead97", "source": "advisor.tools", "event": "tool_ok", "tool": "load_client_financials", "attempt": 1, "ms": 1.6}
+{"time": "2026-12-31T15:19:37.682014+00:00", "level": "WARNING", "run_id": "7626c33ead97", "source": "advisor.tools", "event": "tool_failed", "tool": "get_crm_profile", "error": "CRM returned 404: contact not found"}
+{"time": "2026-12-31T15:19:37.682459+00:00", "level": "INFO", "run_id": "7626c33ead97", "source": "unavailable", "event": "crm_profile_resolved"}
+{"time": "2026-12-31T15:19:37.682635+00:00", "level": "INFO", "run_id": "7626c33ead97", "source": "advisor.orchestrator", "event": "step_selected", "step": "analyze"}
+{"time": "2026-12-31T15:19:37.683050+00:00", "level": "DEBUG", "run_id": "7626c33ead97", "source": "advisor.tools", "event": "tool_ok", "tool": "compute_metrics", "attempt": 1, "ms": 0.2}
+{"time": "2026-12-31T15:19:37.683329+00:00", "level": "DEBUG", "run_id": "7626c33ead97", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_unusual_amounts", "attempt": 1, "ms": 0.0}
+{"time": "2026-12-31T15:19:37.683522+00:00", "level": "DEBUG", "run_id": "7626c33ead97", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_duplicate_payments", "attempt": 1, "ms": 0.0}
+{"time": "2026-12-31T15:19:37.683703+00:00", "level": "DEBUG", "run_id": "7626c33ead97", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_cash_structuring", "attempt": 1, "ms": 0.0}
+{"time": "2026-12-31T15:19:37.683979+00:00", "level": "DEBUG", "run_id": "7626c33ead97", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_spending_trend", "attempt": 1, "ms": 0.1}
+{"time": "2026-12-31T15:19:37.684156+00:00", "level": "DEBUG", "run_id": "7626c33ead97", "source": "advisor.tools", "event": "tool_ok", "tool": "detect_portfolio_risks", "attempt": 1, "ms": 0.0}
+{"time": "2026-12-31T15:19:37.684325+00:00", "level": "INFO", "run_id": "7626c33ead97", "source": "advisor.analyzer", "event": "analysis_done", "findings": 0, "codes": []}
+{"time": "2026-12-31T15:19:37.684478+00:00", "level": "INFO", "run_id": "7626c33ead97", "source": "advisor.orchestrator", "event": "step_selected", "step": "recommend"}
+{"time": "2026-12-31T15:19:37.684613+00:00", "level": "INFO", "run_id": "7626c33ead97", "source": "advisor.recommender", "event": "recommendations_ready", "count": 0}
+{"time": "2026-12-31T15:19:37.684775+00:00", "level": "INFO", "run_id": "7626c33ead97", "source": "advisor.orchestrator", "event": "step_selected", "step": "review"}
+{"time": "2026-12-31T15:19:37.684911+00:00", "level": "INFO", "run_id": "7626c33ead97", "source": "advisor.orchestrator", "event": "review_decision", "decision": "pending_review", "dismissed": 0}
+{"time": "2026-12-31T15:19:37.687405+00:00", "level": "INFO", "run_id": "7626c33ead97", "source": "advisor.orchestrator", "event": "run_finished", "status": "pending_review"}

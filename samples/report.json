@@ -1,0 +1,391 @@
+[
+  {
+    "run_id": "37daa57fbb29",
+    "status": "pending_review",
+    "error": null,
+    "client": {
+      "id": "C001",
+      "name": "Morgan Ellis",
+      "data_as_of": "2026-12-31",
+      "risk_profile": "moderate",
+      "goals": [
+        "Retire at 60",
+        "Fund college costs"
+      ],
+      "crm_source": "live"
+    },
+    "metrics": {
+      "total_assets": 792000.0,
+      "net_worth": 482000.0,
+      "allocation": {
+        "cash": 0.0783,
+        "equity": 0.7449,
+        "fixed_income": 0.1768
+      },
+      "typical_monthly_spend": 4443.43,
+      "liquidity_months": 14.0,
+      "debt_to_assets": 0.391
+    },
+    "net_worth_change_since_last_run": null,
+    "findings": [
+      {
+        "key": "unusual_amount:C001-T049",
+        "code": "unusual_amount",
+        "subject": "C001-T049",
+        "severity": "high",
+        "detail": "$48,000.00 to Harbor Point Holdings on 2026-11-18: 3.4x monthly income, with little wire history to compare",
+        "history": "new"
+      },
+      {
+        "key": "concentration:NOVA",
+        "code": "concentration",
+        "subject": "NOVA",
+        "severity": "high",
+        "detail": "NOVA is 52% of total assets",
+        "history": "new"
+      },
+      {
+        "key": "possible_duplicate:C001-T050+C001-T051",
+        "code": "possible_duplicate",
+        "subject": "C001-T050+C001-T051",
+        "severity": "medium",
+        "detail": "Two payments of $1,850.00 to Northside Roofing on 2026-12-09 and 2026-12-10",
+        "history": "new"
+      },
+      {
+        "key": "allocation_drift:equity",
+        "code": "allocation_drift",
+        "subject": "equity",
+        "severity": "medium",
+        "detail": "equity is 74% of assets against a 55% target for a moderate profile",
+        "history": "new"
+      }
+    ],
+    "recommendations": [
+      {
+        "priority": "high",
+        "action": "Confirm the purpose of this transaction with the client",
+        "rationale": "$48,000.00 to Harbor Point Holdings on 2026-11-18: 3.4x monthly income, with little wire history to compare",
+        "finding_key": "unusual_amount:C001-T049"
+      },
+      {
+        "priority": "high",
+        "action": "Discuss a staged plan to diversify, including the tax impact of selling",
+        "rationale": "NOVA is 52% of total assets",
+        "finding_key": "concentration:NOVA"
+      },
+      {
+        "priority": "medium",
+        "action": "Ask the client whether both payments were intended and dispute one if not",
+        "rationale": "Two payments of $1,850.00 to Northside Roofing on 2026-12-09 and 2026-12-10",
+        "finding_key": "possible_duplicate:C001-T050+C001-T051"
+      },
+      {
+        "priority": "medium",
+        "action": "Review rebalancing towards the target allocation",
+        "rationale": "equity is 74% of assets against a 55% target for a moderate profile",
+        "finding_key": "allocation_drift:equity"
+      }
+    ],
+    "review": {
+      "reasons": [
+        "high-severity findings"
+      ],
+      "decision": {
+        "status": "pending_review",
+        "note": "No reviewer was available for this run",
+        "dismissed": []
+      }
+    },
+    "warnings": [],
+    "steps": [
+      {
+        "step": "fetch",
+        "status": "ok",
+        "ms": 45.4
+      },
+      {
+        "step": "analyze",
+        "status": "ok",
+        "ms": 4.2
+      },
+      {
+        "step": "recommend",
+        "status": "ok",
+        "ms": 0.1
+      },
+      {
+        "step": "review",
+        "status": "ok",
+        "ms": 0.1
+      }
+    ]
+  },
+  {
+    "run_id": "ac889536461a",
+    "status": "no_review_required",
+    "error": null,
+    "client": {
+      "id": "C002",
+      "name": "Priya Raman",
+      "data_as_of": "2026-12-31",
+      "risk_profile": "moderate",
+      "goals": [
+        "Buy a second home"
+      ],
+      "crm_source": "live"
+    },
+    "metrics": {
+      "total_assets": 430000.0,
+      "net_worth": 335000.0,
+      "allocation": {
+        "cash": 0.1047,
+        "equity": 0.5465,
+        "fixed_income": 0.3488
+      },
+      "typical_monthly_spend": 2970.62,
+      "liquidity_months": 15.1,
+      "debt_to_assets": 0.221
+    },
+    "net_worth_change_since_last_run": null,
+    "findings": [],
+    "recommendations": [],
+    "review": {
+      "reasons": [],
+      "decision": null
+    },
+    "warnings": [],
+    "steps": [
+      {
+        "step": "fetch",
+        "status": "ok",
+        "ms": 5.9
+      },
+      {
+        "step": "analyze",
+        "status": "ok",
+        "ms": 4.1
+      },
+      {
+        "step": "recommend",
+        "status": "ok",
+        "ms": 0.1
+      }
+    ]
+  },
+  {
+    "run_id": "c0a1a31c87d4",
+    "status": "pending_review",
+    "error": null,
+    "client": {
+      "id": "C003",
+      "name": "Daniel Osei",
+      "data_as_of": "2026-12-31",
+      "risk_profile": "conservative",
+      "goals": [
+        "Pay down debt"
+      ],
+      "crm_source": "live"
+    },
+    "metrics": {
+      "total_assets": 96100.0,
+      "net_worth": 36100.0,
+      "allocation": {
+        "cash": 0.0323,
+        "equity": 0.5411,
+        "fixed_income": 0.4266
+      },
+      "typical_monthly_spend": 3490.1,
+      "liquidity_months": 0.9,
+      "debt_to_assets": 0.624
+    },
+    "net_worth_change_since_last_run": null,
+    "findings": [
+      {
+        "key": "cash_structuring:C003-T049",
+        "code": "cash_structuring",
+        "subject": "C003-T049",
+        "severity": "high",
+        "detail": "3 cash deposits between $8,000 and $10,000 from 2026-10-05 to 2026-10-14, totalling $27,600.00",
+        "history": "new"
+      },
+      {
+        "key": "low_liquidity:cash",
+        "code": "low_liquidity",
+        "subject": "cash",
+        "severity": "high",
+        "detail": "Cash covers 0.9 months of typical spending",
+        "history": "new"
+      },
+      {
+        "key": "spending_increase:2026-12",
+        "code": "spending_increase",
+        "subject": "2026-12",
+        "severity": "medium",
+        "detail": "Spending of $6,057 in 2026-12 is 74% above the $3,489 median of earlier months, excluding one-off items",
+        "history": "new"
+      },
+      {
+        "key": "high_debt:liabilities",
+        "code": "high_debt",
+        "subject": "liabilities",
+        "severity": "medium",
+        "detail": "Liabilities are 62% of total assets",
+        "history": "new"
+      },
+      {
+        "key": "allocation_drift:equity",
+        "code": "allocation_drift",
+        "subject": "equity",
+        "severity": "medium",
+        "detail": "equity is 54% of assets against a 30% target for a conservative profile",
+        "history": "new"
+      },
+      {
+        "key": "contact_gap:last_contact",
+        "code": "contact_gap",
+        "subject": "last_contact",
+        "severity": "low",
+        "detail": "Last recorded contact was 273 days before the data date",
+        "history": "new"
+      }
+    ],
+    "recommendations": [
+      {
+        "priority": "high",
+        "action": "Refer to compliance before discussing these deposits with the client",
+        "rationale": "3 cash deposits between $8,000 and $10,000 from 2026-10-05 to 2026-10-14, totalling $27,600.00",
+        "finding_key": "cash_structuring:C003-T049"
+      },
+      {
+        "priority": "high",
+        "action": "Build cash reserves towards at least three months of spending",
+        "rationale": "Cash covers 0.9 months of typical spending",
+        "finding_key": "low_liquidity:cash"
+      },
+      {
+        "priority": "medium",
+        "action": "Review recent spending and check that the financial plan still holds",
+        "rationale": "Spending of $6,057 in 2026-12 is 74% above the $3,489 median of earlier months, excluding one-off items",
+        "finding_key": "spending_increase:2026-12"
+      },
+      {
+        "priority": "medium",
+        "action": "Review debt costs and repayment options",
+        "rationale": "Liabilities are 62% of total assets",
+        "finding_key": "high_debt:liabilities"
+      },
+      {
+        "priority": "medium",
+        "action": "Review rebalancing towards the target allocation",
+        "rationale": "equity is 54% of assets against a 30% target for a conservative profile",
+        "finding_key": "allocation_drift:equity"
+      },
+      {
+        "priority": "low",
+        "action": "Schedule a check-in with the client",
+        "rationale": "Last recorded contact was 273 days before the data date",
+        "finding_key": "contact_gap:last_contact"
+      }
+    ],
+    "review": {
+      "reasons": [
+        "high-severity findings"
+      ],
+      "decision": {
+        "status": "pending_review",
+        "note": "No reviewer was available for this run",
+        "dismissed": []
+      }
+    },
+    "warnings": [],
+    "steps": [
+      {
+        "step": "fetch",
+        "status": "ok",
+        "ms": 6.3
+      },
+      {
+        "step": "analyze",
+        "status": "ok",
+        "ms": 4.5
+      },
+      {
+        "step": "recommend",
+        "status": "ok",
+        "ms": 0.2
+      },
+      {
+        "step": "review",
+        "status": "ok",
+        "ms": 0.1
+      }
+    ]
+  },
+  {
+    "run_id": "7626c33ead97",
+    "status": "pending_review",
+    "error": null,
+    "client": {
+      "id": "C004",
+      "name": "Alex Chen",
+      "data_as_of": "2026-12-31",
+      "risk_profile": null,
+      "goals": [],
+      "crm_source": "unavailable"
+    },
+    "metrics": {
+      "total_assets": 28000.0,
+      "net_worth": 28000.0,
+      "allocation": {
+        "cash": 0.2857,
+        "equity": 0.7143
+      },
+      "typical_monthly_spend": 900.0,
+      "liquidity_months": 8.9,
+      "debt_to_assets": 0.0
+    },
+    "net_worth_change_since_last_run": null,
+    "findings": [],
+    "recommendations": [],
+    "review": {
+      "reasons": [
+        "incomplete or degraded data"
+      ],
+      "decision": {
+        "status": "pending_review",
+        "note": "No reviewer was available for this run",
+        "dismissed": []
+      }
+    },
+    "warnings": [
+      "Income-based checks are limited: 'monthly_income' is missing or not a number",
+      "Skipped transactions row 4: 'date' is not a valid YYYY-MM-DD date",
+      "Skipped transactions row 5: 'amount' is missing or not a number",
+      "Skipped transaction C004-T001: repeated id",
+      "CRM returned 404: contact not found. No cached profile, so suitability was not checked"
+    ],
+    "steps": [
+      {
+        "step": "fetch",
+        "status": "ok",
+        "ms": 3.0
+      },
+      {
+        "step": "analyze",
+        "status": "ok",
+        "ms": 1.7
+      },
+      {
+        "step": "recommend",
+        "status": "ok",
+        "ms": 0.1
+      },
+      {
+        "step": "review",
+        "status": "ok",
+        "ms": 0.1
+      }
+    ]
+  }
+]

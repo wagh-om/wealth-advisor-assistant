@@ -1,0 +1,24 @@
+{
+  "C001": {
+    "risk_profile": "moderate",
+    "goals": [
+      "Retire at 60",
+      "Fund college costs"
+    ],
+    "last_contact": "2026-10-20"
+  },
+  "C002": {
+    "risk_profile": "moderate",
+    "goals": [
+      "Buy a second home"
+    ],
+    "last_contact": "2026-11-12"
+  },
+  "C003": {
+    "risk_profile": "conservative",
+    "goals": [
+      "Pay down debt"
+    ],
+    "last_contact": "2026-04-02"
+  }
+}
